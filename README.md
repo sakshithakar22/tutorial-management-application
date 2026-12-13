@@ -26,6 +26,7 @@ We will build a full-stack Tutorial Application in that:
 <img width="700" height="260" alt="image" src="https://github.com/user-attachments/assets/6264edfa-8766-43bd-b7f6-1ef2edffdc7e" />
 
 Full-stack CRUD App Architecture:
+
 <img width="700" height="250" alt="image" src="https://github.com/user-attachments/assets/95820173-8318-4d22-a7e3-053d791187c5" />
 
 ## Project setup
